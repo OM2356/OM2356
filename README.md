@@ -1,161 +1,94 @@
-# 👋 Hi, I'm Omkar Sathe
+## 📚 All My GitHub Repositories
 
-<div align="center">
+I maintain projects and learning repositories across AI, machine learning, full-stack development, automation, Python, Java, web development, and software engineering.
 
-### Aspiring Software Developer | Full-Stack Developer | AI & ML Enthusiast
+### 🤖 AI, Machine Learning & Intelligent Applications
 
-I’m a Third-Year B.Sc. Computer Science student who enjoys building practical software, exploring AI-powered applications, and strengthening problem-solving skills through hands-on projects.
+- [Statsense AI](https://github.com/OM2356/statsense-ai)
+- [Buddy AI Agent](https://github.com/OM2356/Buddy-AI_Agent)
+- [Buddy AI Tutor](https://github.com/OM2356/Buddy_AI_Agent)
+- [Buddy Agent](https://github.com/OM2356/Buddy_Agent)
+- [AI Resume Screening](https://github.com/OM2356/AI)
+- [AI Study Planner](https://github.com/OM2356/AI-Study-Planner)
+- [AI Study Planner (Alternative)](https://github.com/OM2356/Ai_Study_Planner)
+- [SkillGraph AI](https://github.com/OM2356/SkillGraph-AI)
+- [JuriMind AI](https://github.com/OM2356/JuriMind-AI)
+- [NutriMind AI](https://github.com/OM2356/NutriMindAI)
+- [LandSafe Pro](https://github.com/OM2356/landsafe_pro)
+- [Student Performance Prediction](https://github.com/OM2356/student-performance-prediction)
+- [ElderCare System](https://github.com/OM2356/eldercare_system)
+- [Elder Profiles](https://github.com/OM2356/Elder_profiles)
+- [Elder Profiles 31](https://github.com/OM2356/ELDER_PROFILES31)
 
-[![GitHub](https://img.shields.io/badge/GitHub-OM2356-181717?style=for-the-badge&logo=github)](https://github.com/OM2356)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/omkar-sathe-1173b3319)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omkarsathe3103@gmail.com)
+### 👴 Buddy & Elder-Care Project Development
 
-</div>
+- [Buddy](https://github.com/OM2356/Buddy)
+- [Buddy AI Agent](https://github.com/OM2356/Buddy-AI_Agent)
+- [Buddy AI Agent API](https://github.com/OM2356/Buddy_AI_Agent)
+- [Buddy 31](https://github.com/OM2356/buddy31)
+- [Buddy 3103](https://github.com/OM2356/buddy3103)
+- [Buddy Elder AI 03](https://github.com/OM2356/Buddy_Elder_AI_03)
+- [Buddy Elder AI 3103](https://github.com/OM2356/Buddy_Elder_AI_3103)
+- [Buddy Elder AI 31](https://github.com/OM2356/Buddy_Elder_AI_31)
+- [Buddy Eldercare 20](https://github.com/OM2356/Buddy_Eldercare20)
 
----
+### 🌐 Web Development & Applications
 
-## 🙋‍♂️ About Me
+- [FlowState Yoga](https://github.com/OM2356/FlowState-_Yoga)
+- [FlowState Yoga – Master](https://github.com/OM2356/flowstate_01_master_fixed)
+- [FlowState Yoga – Cycle Recovery](https://github.com/OM2356/FlowState---Yoga-Cycle-Recovery)
+- [Yoga](https://github.com/OM2356/yogas)
+- [Yoga New](https://github.com/OM2356/Yoga_new)
+- [Yoga 31](https://github.com/OM2356/YOGA31)
+- [Yoga Project](https://github.com/OM2356/Yoga-)
+- [DailyFlow](https://github.com/OM2356/DailyFlow)
+- [EduAI Platform](https://github.com/OM2356/eduai-platform)
+- [EduAI Platform 2](https://github.com/OM2356/eduai-platform2)
+- [Hotel Booking System](https://github.com/OM2356/HotelBookingSystem)
+- [Phishing URL Detector](https://github.com/OM2356/Phishing-URL-Detector)
+- [Portfolio](https://github.com/OM2356/Omkar-Sathe-Software-Engineer-Portfolio)
+- [Car Project](https://github.com/OM2356/car)
+- [TV Project](https://github.com/OM2356/TV)
+- [Email Project](https://github.com/OM2356/Email)
 
-- 🎓 Third-Year B.Sc. Computer Science student at Bharati Vidyapeeth (Deemed University), Yashwantrao Mohite College, Pune.
-- 💻 Interested in software engineering, full-stack development, and applied AI.
-- 🤖 Building projects that use generative AI, retrieval-augmented generation (RAG), and machine learning.
-- 🧩 Practising Data Structures & Algorithms through my [LeetCode solutions repository](https://github.com/OM2356/OMs).
-- 🏅 General Secretary of my college Sports Club.
-- 🎯 Long-term goal: grow into a Software Development Engineer and contribute to impactful products.
+### 🧪 Python, Backend, Automation & Testing
 
-## 🧭 Current Focus
+- [AI Test Automation with Playwright](https://github.com/OM2356/AI-Test-Automation-Playwright)
+- [Django REST API](https://github.com/OM2356/DjangoRestAPI-Omkar)
+- [Automation](https://github.com/OM2356/Automation)
+- [Smart Automation](https://github.com/OM2356/Smart-Automation)
+- [Selenium](https://github.com/OM2356/Selenium-)
+- [Daily Commit Bot](https://github.com/OM2356/Daily-Commit-Bot)
+- [Docker Test App](https://github.com/OM2356/docker-testapp)
+- [My Agent](https://github.com/OM2356/my_agent)
+- [OpenCV](https://github.com/OM2356/OpenCV)
+- [CommBank Server](https://github.com/OM2356/CommBank-Server)
 
-- Data Structures & Algorithms and problem solving
-- Java, Python, JavaScript and TypeScript
-- Full-stack application development and REST APIs
-- Generative AI, Gemini API and RAG-based applications
-- Databases, authentication and backend engineering
-- Cloud deployment, Docker and developer workflows
+### 💻 Programming, DSA & Learning Projects
 
-## 🛠️ Technologies & Tools
+- [LeetCode Solutions](https://github.com/OM2356/OMs)
+- [Python / ML Project](https://github.com/OM2356/omkar)
+- [Quiz Project](https://github.com/OM2356/Quize)
+- [Quiz Project 2](https://github.com/OM2356/Quize1)
+- [Memory Card Game](https://github.com/OM2356/memorycard)
+- [Subway Surfers Game](https://github.com/OM2356/Subway-Surfers)
+- [OM12](https://github.com/OM2356/om12)
+- [OMS31](https://github.com/OM2356/OMS31)
+- [Sub Project](https://github.com/OM2356/sub)
 
-*Technologies below are based on languages, dependencies and project documentation found across my repositories. Some are used in projects; others are areas I’m actively developing.*
+### 🏅 Other Projects & Challenges
 
-### Languages
+- [UnvibeCode Challenge 2026](https://github.com/OM2356/UnvibeCode-Challenge-2026)
+- [HackKro](https://github.com/OM2356/HackKro)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+### 👤 Profile Repository
 
-### Frontend & Backend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
-![Django REST Framework](https://img.shields.io/badge/Django_REST-092E20?style=for-the-badge&logo=django&logoColor=white)
-
-### AI, Machine Learning & Data
-
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
-- Generative AI integration, prompt workflows and RAG fundamentals
-- Model-based prediction, data preparation and computer vision fundamentals
-
-### Databases & Infrastructure
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
-
-## 🚀 Featured Projects
-
-### 🤖 AI & Intelligent Applications
-
-| Project | What it does | Technologies |
-|---|---|---|
-| [Buddy AI Agents](https://github.com/OM2356/Elder_profiles) | Accessible AI learning assistant for older adults, with voice/text interaction, educational RAG, safety checks and feedback. | React, TypeScript, Node.js, Express, Gemini |
-| [Buddy AI Tutor API](https://github.com/OM2356/Buddy_AI_Agent) | RAG-powered tutor assistant with a vector-enabled knowledge store. | Python, FastAPI, PostgreSQL, pgvector, Gemini |
-| [AI Resume Screening](https://github.com/OM2356/AI) | Resume parsing and AI-assisted candidate-to-role matching. | React, TypeScript, Express, Firebase, Gemini |
-| [AI Study Planner](https://github.com/OM2356/AI-Study-Planner) | Personalized study schedules, authentication and progress tracking. | React, Flask, SQLite, SQLAlchemy, JWT |
-| [ElderCareAI](https://github.com/OM2356/eldercare_system) | Multi-agent elderly-care prototype for monitoring, reminders and caregiver summaries. | Python, scikit-learn, pandas, Ollama, React |
-| [LandSafe Pro](https://github.com/OM2356/landsafe_pro) | AI-assisted property document analysis and risk insights. | React, TypeScript, Express, Gemini |
-
-### 🌐 Web & Application Development
-
-- [FlowState Yoga](https://github.com/OM2356/FlowState-_Yoga) — mood-based yoga and wellness platform with user accounts and database-backed profiles. (Next.js, React, TypeScript, Prisma, SQLite)
-- [Phishing URL Detector](https://github.com/OM2356/Phishing-URL-Detector) — browser-based URL risk analysis and phishing-awareness tool. (React, TypeScript, Tailwind CSS, Vite)
-- [Flask To-Do App](https://github.com/OM2356/OMS31) — task management with login, protected user sessions and SQLite storage.
-- [Django REST API](https://github.com/OM2356/DjangoRestAPI-Omkar) — Django REST Framework learning project.
-- [Hotel Booking System](https://github.com/OM2356/HotelBookingSystem) — Java console application demonstrating booking and room-management logic.
-
-### 🧪 Machine Learning, Automation & Practice
-
-- [Student Performance Prediction](https://github.com/OM2356/student-performance-prediction) — ML-based student marks prediction.
-- [Diabetes Prediction System](https://github.com/OM2356/omkar) — Flask application using a machine-learning model.
-- [OpenCV Projects](https://github.com/OM2356/OpenCV) — image processing, resizing, grayscale and face-detection exercises.
-- [Selenium Automation](https://github.com/OM2356/Selenium-) — browser automation and basic web data extraction.
-- [LeetCode Practice](https://github.com/OM2356/OMs) — solutions covering arrays, strings, linked lists, binary search, dynamic programming, backtracking and more.
-- [Subway Surfers-style Game](https://github.com/OM2356/Subway-Surfers) — browser endless-runner game using HTML, CSS, JavaScript and Canvas.
-- [DSA Quiz](https://github.com/OM2356/Quize) · [Python Quiz](https://github.com/OM2356/Quize1) · [Memory Card Game](https://github.com/OM2356/memorycard)
-
-[Explore all my repositories →](https://github.com/OM2356?tab=repositories)
-
-## 🏆 Leadership & Activities
-
-- General Secretary — College Sports Club
-- Participate in coding activities, technical workshops and collaborative projects
-- Enjoy volleyball, chess and exploring new technologies
-
-## 📚 Currently Learning
-
-- Advanced DSA and interview problem solving
-- Backend engineering and API design
-- Machine learning and practical generative AI
-- System design and cloud technologies
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=OM2356&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=OM2356&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=OM2356&theme=tokyonight&hide_border=true)
-
-</div>
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-OM2356-181717?style=for-the-badge&logo=github)](https://github.com/OM2356)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/omkar-sathe-1173b3319)
-[![Email](https://img.shields.io/badge/Email-omkarsathe3103%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omkarsathe3103@gmail.com)
-[![Portfolio Projects](https://img.shields.io/badge/Portfolio-My_Projects-000000?style=for-the-badge&logo=vercel)](https://vercel.com/om2356s-projects)
-
-</div>
+- [OM2356 – GitHub Profile README](https://github.com/OM2356/OM2356)
 
 ---
 
-<div align="center">
+## 🔗 Explore My GitHub
 
-**“Learn continuously. Build thoughtfully. Improve every day.”**
+[![Explore Repositories](https://img.shields.io/badge/Explore-All_61_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/OM2356?tab=repositories)
 
-Thanks for visiting my profile! ⭐
-
-</div>
+**Note:** These repositories represent a combination of projects, experiments, learning exercises, and development iterations. Their implementation status and technology stacks may differ.
